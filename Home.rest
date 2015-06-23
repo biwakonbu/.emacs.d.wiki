@@ -3,4 +3,4 @@ HOME
 
 - keybind_ .
 
-.. _keybind: keybind.rest
+.. _keybind: keybind
