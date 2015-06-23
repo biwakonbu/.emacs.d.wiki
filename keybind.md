@@ -1,8 +1,3 @@
-Custom Keybindings
-==================
+## Custom Keybindings
 
-Global
-------
-
-C-h
-  バックスペース
+### Global
