@@ -1,6 +1,6 @@
 HOME
 =====
 
-- keybind_ .
+- keybind_
 
 .. _keybind: keybind
